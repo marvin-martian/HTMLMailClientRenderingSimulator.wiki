@@ -1,10 +1,10 @@
 # Roadmap
 
-## v1.0.0+
+## v1.0.0 - v1.9.9
 
 I expect development of version 1.0.0 will remain relatively static, it was more of a prototype/proof of concept project. So only bug fixes will be considered, though I may add support for the python version of [peterbe/premailer](https://github.com/peterbe/premailer) as well.
 
-## v2.0.0
+## v2.0.0+
 ### The Target
 The biggest hurdle to version 2.0.0 is to move away from the Campaign Monitor based test matrix. The main reason for this is that the matrix is incomplete. It does not cover the entire scope of HTML and CSS. It also does not encompass all mail clients. The HTML Mail Client Rendering Simulator is only going to be limited in accuracy by it's test data. So to improve this we must first improve the test data.
 
