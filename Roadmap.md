@@ -28,7 +28,7 @@ No personal data will be collected (email addresses, ip addresses, date-time etc
 
 **Step 3 - Re-integrate the new test data back into the simulator.**
 
-As the test data will improve over time, the idea is to allow the simulator to adjust to the latest available data set.
+As the test data will improve over time, the idea is to allow the simulator to adjust to the latest available data set. I would also like to introduce a scoring feature that can give a consistency rating to a HTML mail template against the test data. 
 
 ## How you can help?
 
